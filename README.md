@@ -37,8 +37,8 @@
 <!-- LATEST:START -->
 ```text
 3a77a1a  agentflow: security: document stable runtime scan exceptions (3 months ago)
-833fbf0  BTT-tech-docs-workshop: Initial commit (20 days ago)
-c4a3e01  open-links: feat: Accept a compact v2 link payload to keep email link... (1 month ago)
+833fbf0  BTT-tech-docs-workshop: Initial commit (21 days ago)
+c4a3e01  open-links: feat: Accept a compact v2 link payload to keep email link... (2 months ago)
 0067f26  treasure-skills: feat: Add pptx-master skill for pixel-perfect deck buildi... (4 months ago)
 5f04cd1  fog-of-war-chess: style: polish pass on accessibility, meta tags, and lobby... (7 months ago)
 ```
